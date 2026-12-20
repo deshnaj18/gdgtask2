@@ -27,12 +27,9 @@ while True:
     if ch==1:
         d=accept()
         id = max(students.keys()) + 1
-        print(id)
         students[id]=d
         f.write(str(d)+"\n")
     elif ch==2:
-        print("ID:", id)
-        print("Students:", students)
         for i in students:
             for values in students[i].values():
                 print(values)   
